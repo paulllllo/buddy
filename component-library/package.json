@@ -33,12 +33,12 @@
   },
   "scripts": {
     "clean": "rimraf dist",
-    "build": "pnpm run clean && rollup -c",
-    "dev": "rollup -c -w",
+    "build": "node init && pnpm run clean && rollup -c",
+    "dev": "node init && rollup -c -w",
     "typecheck": "tsc --noEmit",
     "test": "jest",
     "storybook": "storybook dev -p 6006",
-    "build:storybook": "storybook build",
+    "build:storybook": "node init && storybook build",
     "lint": "eslint 'src/**/*.{ts,tsx}'",
     "prepare": "husky install"
   },

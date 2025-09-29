@@ -53,6 +53,8 @@ async def startup_event():
     from app.services.stage_template_service import StageTemplateService
     from app.database import SessionLocal
     
+import utils.transport
+import utils.session
     db = SessionLocal()
     try:
         # Seed content types

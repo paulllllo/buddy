@@ -54,8 +54,6 @@ coverage/
 *.zip
 *.rar
 *.7z
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -64,8 +62,11 @@ Thumbs.db
 
 # IDE/Editor specific ignores (common)
 .idea/
-.vscode/
 *.swp
 *.bak
 *~
 .history/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
